@@ -35,7 +35,7 @@ jobs:
       - name: Build site
         run: |
           rm -rf public
-          hugo --gc --minify --baseURL "" --destination public
+          hugo --gc --minify --baseURL "https://esdon.github.io/" --destination public
           ls -la public
 
       - name: Upload artifact

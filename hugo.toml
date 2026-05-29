@@ -1,0 +1,37 @@
+baseURL = 'https://Esdon.github.io/'
+locale = 'zh'
+title = 'Esdon'
+theme = 'dream'
+defaultContentLanguage = 'zh'
+
+[params]
+author = 'Esdon'
+avatar = '/images/20260529_114637_wallhaven-3l65w9.png'
+authorLink = '/about'
+
+favicon = '/favicon.ico'
+favicon16x16 = '/favicon.ico'
+favicon32x32 = '/favicon.ico'
+
+headerTitle = "Esdon'blog"
+
+lightTheme = "emerald"
+darkTheme = "forest"
+
+hasCJKLanguage = true
+motto = "好好学习，天天向上"
+
+showTableOfContents = true
+showSummaryCoverInPost = true
+imageZoomableInPost = true
+showPrevNextPost = true
+
+reorderNavItems = ["search", "home", "about", "categories", "tags"]
+
+[params.navItems.home]
+href = "/"
+title = "首页"
+
+[params.navItems.about]
+href = "/about/"
+title = "关于"
